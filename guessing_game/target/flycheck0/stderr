@@ -1,11 +1,2 @@
     Checking guessing_game v0.1.0 (C:\Users\parth\Rust_Workspace\guessing_game)
-warning: unused dependency `colored`
- --> Cargo.toml:8:1
-  |
-8 | colored = "3"#Added colored dependency
-  | ^^^^^^^^^^^^^
-  |
-  = note: `cargo::unused_dependencies` is set to `warn` by default
-help: consider removing the dependency on `colored`
-warning: `guessing_game` (manifest) generated 1 warning
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.16s
