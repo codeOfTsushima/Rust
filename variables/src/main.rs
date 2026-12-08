@@ -9,5 +9,6 @@ fn main() {
     println!("The updated value of x is {}",x);
     //const varibales aren't mutable
     const SUBSCRIBER_COUNT: u32 = 32_4343;
+    println!("Constant variable {}", SUBSCRIBER_COUNT);
 
 }
