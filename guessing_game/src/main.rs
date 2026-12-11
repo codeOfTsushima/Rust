@@ -17,8 +17,6 @@ fn main() {
 
     loop{
 
-    
-         
     println!("Please input your guess");
 
     // Make a mutable (changeable) empty String to hold whatever the user types

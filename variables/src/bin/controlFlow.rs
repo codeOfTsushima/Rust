@@ -21,4 +21,33 @@ let result = loop{
 };
 println!("The result is {}", result);
 
+//While loop
+let mut countdown = 5;
+
+    while countdown > 0 {
+        println!("{countdown}...");
+        countdown -= 1;
+    }
+
+    println!("Liftoff!");
+//For loop
+
+    for n in 1..5 {//1..5 -> 1 to 5
+        print!("{n} ");
+    }
+    println!();
+
+    for n in 1..=5 {
+        print!("{n} ");
+    }
+    println!();
+
+    //iter
+
+    let a = [10,20,30,40];
+
+    for element in a.iter(){
+        println!("The value is: {}", element);
+    }
 }
+
