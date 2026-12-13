@@ -42,7 +42,6 @@ let mut countdown = 5;
     }
     println!();
  
-
     //iter
 
     let a = [10,20,30,40];
