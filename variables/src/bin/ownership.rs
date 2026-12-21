@@ -36,6 +36,7 @@ fn main() {
 
     println!("{}", name);
     println!("{}", university);
-
+//- String: An owned, growable string allocated on the heap.
+// - &str: A string slice, which is a reference to string data. It does not own that data.
 
 }
