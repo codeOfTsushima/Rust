@@ -26,6 +26,16 @@ fn main() {
 // The actual string data is stored on the heap, while the String structure itself is stored on the stack.
 
 
+//String type and memory allocation
+
+//String vs &str
+
+
+    let name = String::from("Parthip");
+    let university = "Parul University";
+
+    println!("{}", name);
+    println!("{}", university);
 
 
 }
