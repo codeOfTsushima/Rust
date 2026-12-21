@@ -10,4 +10,22 @@ fn main() {
     let result = x + y;
 
     println!("{}", result);
-}//The integer value is known therefore it's in the stack rather than in heap memory
+//The integer value is known therefore it's in the stack rather than in heap memory
+
+
+//Now consider a string
+
+    let name = String::from("Parthip");
+
+    println!("{}", name);
+
+//A String contains three important pieces of information:
+// - Pointer: points to the string data on the heap.
+// - Length: number of bytes currently used.
+// - Capacity: amount of heap memory allocated.
+// The actual string data is stored on the heap, while the String structure itself is stored on the stack.
+
+
+
+
+}
