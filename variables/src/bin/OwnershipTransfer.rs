@@ -13,4 +13,16 @@ fn main(){
     println!("{}",s3);
     println!("{}",s4);
     //Now the double error doesn't show
+
+
+    //Copy vs Move
+
+    let x = 10;
+
+    let y = x;
+
+    println!("x: {}", x);
+    println!("y: {}", y);
+
+    
 }
